@@ -1,0 +1,2 @@
+1. ```Renderable2D``` is an interface implemented on entities that uses 2D renderers. It provides interfaces for those entities.
+2. ```Texture2D``` is the 2D textures for those entities. There are four kinds of Texture2D: ```SingleTexture2D```, ```Animation2D```, ```Animation2D.Combined```, ```VideoResource```
