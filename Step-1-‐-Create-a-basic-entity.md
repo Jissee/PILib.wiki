@@ -29,7 +29,8 @@ public class MyEntity extends LivingEntity {
 // 5. 创建注册类，注册我们的实体
 //    Create registry class and register our entity
 public class EntityRegistry {
-    public static final DeferredRegister<EntityType<?>> ENTITIES = DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, MODID);
+    public static final DeferredRegister<EntityType<?>> ENTITIES = 
+            DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, MODID);
 
     public static final RegistryObject<EntityType<MyEntity>> MY_ENTITY = ENTITIES.register("my_entity",
             () -> EntityType.Builder.of(MyEntity::new, MobCategory.CREATURE)
