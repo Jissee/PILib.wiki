@@ -57,7 +57,7 @@ public class EventHandler {
 // 7. 注册到模组事件总线
 //    Register to mod event bus
 public class MyMod {
-    ......
+    
     public MyMod() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         EntityRegistry.ENTITIES.register(bus);
@@ -66,7 +66,7 @@ public class MyMod {
         MinecraftForge.EVENT_BUS.register(EventHandler.class);
         MinecraftForge.EVENT_BUS.addListener(EventHandler::onCreateAttribute);
     }
-    ......
+    
 }
 
 ```
