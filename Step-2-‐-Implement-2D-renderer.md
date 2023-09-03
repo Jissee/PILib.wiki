@@ -15,7 +15,6 @@ public class MyEntity extends LivingEntity implements Renderable2D {
 ```
 // 2. 创建渲染器，继承自 "Renderer2D"
 //    Create renderers, which should extends "Renderer2D"
-
 public class MyEntityRenderer extends Renderer2D<MyEntity> {
     public MyEntityRenderer(EntityRendererProvider.Context pContext) {
         super(pContext);
