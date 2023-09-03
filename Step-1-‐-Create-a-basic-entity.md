@@ -56,7 +56,7 @@ public class EventHandler {
 //    Register to mod event bus
 public class MyMod {
     ......
-    public MyMod(){
+    public MyMod() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         EntityRegistry.ENTITIES.register(bus);
         
