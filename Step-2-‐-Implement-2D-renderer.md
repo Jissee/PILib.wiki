@@ -25,6 +25,22 @@ public class MyEntityRenderer extends Renderer2D<MyEntity> {
 ```
 // 3. 注册渲染器
 //    Register renderers
+public class EventHandler {
+    @SubscribeEvent
+    public static void onRegisterRenderers(EntityRenderersEvent.RegisterRenderers event){
+        event.registerEntityRenderer(EntityRegistry.MY_ENTITY.get(), MyEntityRenderer::new);
+    }
+}
+// 4. 记得把事件类注册到事件总线上
+      Remember to register the event to event bus
+public class MyMod {
+    
+    public MyMod() {
 
+        // 以下两句二选一 Choose one of two following statements
+        MinecraftForge.EVENT_BUS.register(EventHandler.class); // 不要重复写  Do not duplicate this statement
+        MinecraftForge.EVENT_BUS.addListener(EventHandler::onRegisterRenderers);
+    }
+}
 
 ```
