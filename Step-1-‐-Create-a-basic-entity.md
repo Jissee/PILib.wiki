@@ -1,7 +1,7 @@
-所有代码基于 1.19.2 版本，不同版本可能有所不同
-All the codes are based on version 1.19.2, and methods or classes may be different between each versions
+所有代码基于 1.19.2 版本，不同版本可能有所不同    
+All the codes are based on version 1.19.2, and methods or classes may be different between each versions    
 圆周率库的渲染器只适用于实体，如生物、矿车、船、掉落物等。你需要先创建实体。以下是创建实体的简单方法      
-The renderers of PiLib is only for entities like mobs, minecarts, boats and drops. Here is a simple guide to create your own entity
+The renderers of PiLib is only for entities like mobs, minecarts, boats and drops. Here is a simple guide to create your own entity   
 ```
 // 1. 创建实体类，需要从任意现有类（如 "LivingEntity"）中继承
 //    Create the entity class, which should extend any existing class like "LivingEntity".
