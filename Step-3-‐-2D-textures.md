@@ -3,7 +3,7 @@ Every entity has a ```TextureManager2D``` to manage textures, which can contain 
 
 材质共有四种类型    
 There are four kinds of textures.    
-
+    
 ```SingleTexture2D```    
 表示单张图片，在运行过程中始终不变    
 represents a single static picture that will not change during game play    
@@ -19,3 +19,4 @@ represent animations which is combined from different animations with different 
 ```VideoResource```    
 表示视频，有固定帧数和帧率，可以带有声音，可能需要使用 ffmpeg 解码    
 represent videos with specific frame counts and rates, sometimes also with sounds and may decode with ffmpeg    
+
